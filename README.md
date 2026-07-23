@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Rachid</h1>
 
-<h3 align="center">Senior Backend Developer · SaaS Architect · Distributed Systems</h3>
+<h3 align="center">Senior Backend Developer · AI Augmented Developer </h3>
 
 <p align="center">
   <a href="https://biokit.me/rachid"><img src="https://img.shields.io/badge/Portfolio-biokit.me-6C47FF?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="Portfolio" /></a>
